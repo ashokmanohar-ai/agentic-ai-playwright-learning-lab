@@ -1,0 +1,8 @@
+{
+  "login.email": { "strategy": "label", "value": "Email" },
+  "login.password": { "strategy": "label", "value": "Password" },
+  "login.submit": { "strategy": "role", "role": "button", "name": "Sign in" },
+  "shop.addBackpack": { "strategy": "testId", "value": "add-backpack" },
+  "shop.cart": { "strategy": "role", "role": "link", "name": "Cart" },
+  "cart.checkout": { "strategy": "role", "role": "button", "name": "Checkout" }
+}

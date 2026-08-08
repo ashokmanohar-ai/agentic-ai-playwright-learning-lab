@@ -1,0 +1,15 @@
+node_modules/
+.playwright-browsers/
+.env
+test-results/
+reports/playwright-html/
+reports/junit/
+reports/governance/
+generated/agent-runs/*.json
+generated/plans/*.json
+generated/healing-proposals/*.json
+generated/specs/*.ts
+playwright-report/
+.DS_Store
+*.log
+!.gitkeep

@@ -1,0 +1,7 @@
+version: 1.0.0
+categories:
+  application_defect: ["unexpected status", "business assertion", "server error"]
+  automation_defect: ["strict mode violation", "locator", "expect timeout"]
+  environment_failure: ["ECONNREFUSED", "DNS", "browser closed"]
+  data_failure: ["missing test data", "duplicate", "invalid fixture"]
+  ai_uncertainty: ["low confidence", "budget exceeded", "approval missing"]

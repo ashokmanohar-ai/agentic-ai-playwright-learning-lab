@@ -1,0 +1,14 @@
+{
+  "title": "checkout button should be visible",
+  "error": "expect timeout: locator getByRole('button', { name: 'Checkout' }) resolved to no elements",
+  "attachments": ["test-results/example/trace.zip", "test-results/example/failure.png"],
+  "locator": {
+    "locatorKey": "cart.checkout",
+    "expectedName": "Checkout",
+    "candidates": [
+      { "selector": "getByRole('button', { name: 'Proceed to checkout' })", "accessibleName": "Proceed to checkout", "stableAttribute": true },
+      { "selector": "locator('#checkout')", "accessibleName": "Checkout", "stableAttribute": true },
+      { "selector": "locator('.primary')", "accessibleName": "Continue", "stableAttribute": false }
+    ]
+  }
+}

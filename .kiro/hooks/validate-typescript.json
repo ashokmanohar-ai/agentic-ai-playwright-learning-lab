@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Validate TypeScript on save",
+      "description": "Runs ESLint without auto-fixing so AI-originated changes remain reviewable.",
+      "trigger": "PostFileSave",
+      "matcher": "\\.(ts|tsx)$",
+      "action": { "type": "command", "command": "npx eslint" }
+    }
+  ]
+}

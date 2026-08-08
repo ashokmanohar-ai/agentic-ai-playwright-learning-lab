@@ -1,0 +1,50 @@
+{
+  "name": "agentic-ai-playwright-learning-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A production-oriented learning platform for Playwright automation with governed Agentic AI workflows.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20 <25"
+  },
+  "scripts": {
+    "app": "node --import tsx sample-app/server.ts",
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "test:e2e": "playwright test tests/e2e",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:unit": "vitest run tests/unit",
+    "test:all": "npm run test:unit && playwright test",
+    "agent:plan": "node --import tsx scripts/run-agent-workflow.ts requirements/examples/checkout.story.md",
+    "agent:demo": "node --import tsx scripts/run-agent-workflow.ts requirements/examples/checkout.story.md --approve-generation",
+    "agent:execute:plan": "node --import tsx scripts/run-approved-suite.ts --suite=e2e",
+    "agent:execute:dry": "node --import tsx scripts/run-approved-suite.ts --suite=e2e --approve-execution",
+    "agent:execute:demo": "node --import tsx scripts/run-approved-suite.ts --suite=e2e --approve-execution --execute",
+    "failure:analyze": "node --import tsx scripts/analyze-failure.ts tests/fixtures/sample-failure.json",
+    "generated:validate": "node --import tsx scripts/validate-generated-artifacts.ts",
+    "notebooks:validate": "node scripts/validate-notebooks.mjs",
+    "docs:validate": "node scripts/validate-doc-links.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "validate": "npm run lint && npm run typecheck && npm run test:unit && npm run notebooks:validate && npm run docs:validate && npm run generated:validate",
+    "report": "playwright show-report reports/playwright-html"
+  },
+  "dependencies": {
+    "dotenv": "17.4.2",
+    "yaml": "2.9.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "@types/node": "24.10.1",
+    "@typescript-eslint/eslint-plugin": "8.66.0",
+    "@typescript-eslint/parser": "8.66.0",
+    "eslint": "9.39.2",
+    "tsx": "4.23.11",
+    "typescript": "5.9.3",
+    "vitest": "4.1.10"
+  }
+}

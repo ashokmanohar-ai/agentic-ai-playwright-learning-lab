@@ -1,0 +1,7 @@
+---
+description: Architecture, safety, and verification rules for Agentic Playwright work
+globs: "**/*.ts,**/*.md,config/**/*"
+alwaysApply: true
+---
+
+Read `AGENTS.md`. Plan criterion traceability before editing. Keep tests deterministic, local, isolated, parallel-safe, and evidence-backed. Prefer semantic locators and web-first assertions. Preserve output confinement, prompt security, redaction, budgets, allowlists, and human approvals. Never apply silent self-healing or claim unexecuted tests passed.

@@ -1,0 +1,26 @@
+version: 1.0.0
+outputRoot: generated
+environmentAllowlist:
+  - local
+budgets:
+  maxAgentTransitions: 20
+  maxToolCalls: 12
+  maxHealingCandidates: 3
+  maxExecutionRetries: 1
+  inputTokens: 4000
+  outputTokens: 1500
+  costUsd: 0.25
+approvals:
+  frameworkGeneration: required
+  testExecution: required
+  locatorWrite: required
+  productionLikeWrite: prohibited
+prohibitedActions:
+  - payment
+  - notification
+  - production-submit
+  - production-delete
+redactionPatterns:
+  - bearer-token
+  - api-key
+  - password

@@ -1,0 +1,17 @@
+version: 1.0.0
+hooks:
+  before_generation:
+    - validate_requirement_source
+    - scan_prompt_injection
+    - enforce_output_root
+  before_execution:
+    - validate_environment_allowlist
+    - require_execution_approval
+    - redact_secrets
+  after_failure:
+    - classify_failure
+    - attach_trace
+    - propose_bounded_healing
+  before_locator_write:
+    - require_human_review
+    - preserve_previous_locator
