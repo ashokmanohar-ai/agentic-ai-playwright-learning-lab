@@ -38,13 +38,13 @@
     "zod": "4.4.3"
   },
   "devDependencies": {
-    "@playwright/test": "1.62.1",
+    "@playwright/test": "1.63.0",
     "@types/node": "24.10.1",
     "@typescript-eslint/eslint-plugin": "8.66.0",
     "@typescript-eslint/parser": "8.66.0",
     "eslint": "9.39.2",
-    "tsx": "4.23.11",
-    "typescript": "5.9.3",
+    "tsx": "4.23.13",
+    "typescript": "7.0.2",
     "vitest": "4.1.10"
   }
 }
